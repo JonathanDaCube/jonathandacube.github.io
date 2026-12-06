@@ -1,0 +1,20 @@
+[
+  {
+    "title": "GitHub",
+    "description": "Projects, experiments, and everything in between.",
+    "url": "https://github.com/JonathanDaCube",
+    "image": "images/github.svg"
+  },
+  {
+    "title": "This website",
+    "description": "Take a look at the code behind this little space.",
+    "url": "https://github.com/JonathanDaCube/jonathandacube.github.io",
+    "image": "images/website.svg"
+  },
+  {
+    "title": "MDN Web Docs",
+    "description": "A handy place to learn and explore the web.",
+    "url": "https://developer.mozilla.org/",
+    "image": "images/discover.svg"
+  }
+]
